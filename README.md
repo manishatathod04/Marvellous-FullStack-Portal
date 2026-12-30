@@ -303,12 +303,3 @@ Through this project, I gained practical knowledge of:
 
 
 
----
-
-\<p align="center">
-&#x20; ⭐ If you find this project useful, feel free to explore the repository!
-\</p>
-
-\<p align="center">
-&#x20; \<b>Thank You for Visiting! 😊\</b>
-\</p>
